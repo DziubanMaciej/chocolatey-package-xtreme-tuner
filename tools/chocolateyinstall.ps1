@@ -8,20 +8,11 @@ if ($installDir -and $noAutohotkey) {
 }
 $toolsDir = "$(Split-Path -parent $MyInvocation.MyCommand.Definition)"
 
-$downloadArgs = @{
-    PackageName   = $packageName
-    Url           = "https://www.kfa2.com/downloads/XtremeTuner_Android(1.0.5.8).rar"
-    Checksum      = "1A78743A8B97318FB145059292F1C51BC2D87426C042186536C58697E957B125"
-    ChecksumType  = "sha256"
-    UnzipLocation = $toolsDir
-}
-Install-ChocolateyZipPackage @downloadArgs
-
 $installArgs = @{
     PackageName    = $packageName
     FileType       = "exe"
     SilentArgs     = "/S"
-    File           = "$toolsDir\XtremeTuner_Android.EXE"
+    File           = "$toolsDir\XtremeTuner_en_v1.1.0.5.EXE"
     ValidExitCodes = @(0)
 }
 if (-not $noAutohotkey) {

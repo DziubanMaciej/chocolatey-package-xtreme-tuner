@@ -30,4 +30,4 @@ $uninstallArgs = @{
 Uninstall-ChocolateyPackage @uninstallArgs
 
 Write-Host "Removing temporary folder $temporaryFolder"
-Remove-Item $temporaryFolder -Force -Recurse
+Remove-Item $temporaryFolder -Force -Recurse -ErrorAction SilentlyContinue
