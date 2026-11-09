@@ -3,7 +3,14 @@
   <metadata>
     <id>xtreme-tuner</id>
     <title>Xtreme Tuner</title>
-    <version>1.1.0.5-patch1</version>
+    <!--
+      Upstream version already uses all four segments, so per Chocolatey's package fix version notation
+      two digits are appended for package fixes: 1.1.0.5 -> 1.1.0.500, first fix 1.1.0.501, and so on.
+      1.1.0.5 itself can't be used, because it's already taken on the community feed.
+      Future versions MUST keep the two extra digits (e.g. 1.1.0.6 -> 1.1.0.600), or they'll sort below this one.
+      See https://docs.chocolatey.org/en-us/create/create-packages/#package-fix-version-notation
+    -->
+    <version>1.1.0.500</version>
     <authors>Galax</authors>
     <owners>mdziuban</owners>
     <summary>Xtreme Tuner</summary>
@@ -23,7 +30,7 @@ This package uses Autohotkey (AHK) by default to proceed with the installation, 
 ]]>
     </description>
     <dependencies>
-      <dependency id="autohotkey.portable" />
+      <dependency id="autohotkey.portable" version="[1.1.27,1.2)" />
     </dependencies>
   </metadata>
   <files>
