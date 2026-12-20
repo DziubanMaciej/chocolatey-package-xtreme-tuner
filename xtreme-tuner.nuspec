@@ -10,7 +10,7 @@
       Future versions MUST keep the two extra digits (e.g. 1.1.0.6 -> 1.1.0.600), or they'll sort below this one.
       See https://docs.chocolatey.org/en-us/create/create-packages/#package-fix-version-notation
     -->
-    <version>1.1.0.500</version>
+    <version>1.1.0.501</version>
     <authors>Galax</authors>
     <owners>mdziuban</owners>
     <summary>Xtreme Tuner</summary>
